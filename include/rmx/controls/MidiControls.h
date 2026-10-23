@@ -1,6 +1,6 @@
 #pragma once
-#include "Engine.h"
-#include "State.h"
+#include "rmx/Engine.h"
+#include "rmx/State.h"
 
 namespace rmx {
 // MIDI decoding belongs to adapters. Mapping, pickup and transport rules are

@@ -1,6 +1,6 @@
 #pragma once
-#include "ControlActions.h"
-#include "Engine.h"
+#include "rmx/Engine.h"
+#include "rmx/controls/ControlActions.h"
 
 namespace rmx::hardware {
 // Physical input order is the wiring contract. IDs match hardware/cad/generate.py.

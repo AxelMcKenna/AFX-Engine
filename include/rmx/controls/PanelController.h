@@ -1,7 +1,7 @@
 #pragma once
-#include "ControlActions.h"
-#include "Engine.h"
-#include "Panel.h"
+#include "rmx/Engine.h"
+#include "rmx/controls/ControlActions.h"
+#include "rmx/controls/Panel.h"
 namespace rmx::panel {
 template <class Read, class Write, class Send>
 bool activate(const Control& c, Read read, Write write, Send send, bool shift = false) {

@@ -1,5 +1,5 @@
 #pragma once
-#include "Parameters.h"
+#include "rmx/Parameters.h"
 
 namespace rmx {
 // The persisted source encoding predates the bit mask: 0=input, 1=pad,
