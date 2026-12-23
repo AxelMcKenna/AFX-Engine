@@ -29,7 +29,7 @@ Start with [`include/rmx/Engine.h`](include/rmx/Engine.h). Included this way, on
 
 | Path | Contents |
 | --- | --- |
-| `include/rmx`, `src/core` | The engine |
+| `include/rmx`, `src/core` | The engine. List new source files in `src/core/sources.txt` |
 | `tests` | Engine and measurement checks |
 | `tools/cli`, `tools/probes` | Offline renderer, benchmark, soak and measurement probes |
 | `tools/audio`, `research/audio` | Sound-matching tools and their recorded measurements |

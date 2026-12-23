@@ -1,0 +1,25 @@
+# Every engine source and how to build it. This repository's CMakeLists.txt reads
+# it, and so do firmware builds that compile the sources themselves.
+#   exact    audio code that must be compiled with -ffp-contract=off
+#   core     everything else a product needs
+#   desktop  file handling that firmware leaves out
+exact NoiseModulator.cpp
+exact Spiral.cpp
+exact CutAdd.cpp
+exact TransRoll.cpp
+exact GateDrive.cpp
+exact FactoryRelease.cpp
+exact ReverbDown.cpp
+exact ReverbUp.cpp
+exact drums/Kick.cpp
+exact drums/Snare.cpp
+exact drums/Clap.cpp
+exact drums/Hat.cpp
+core Engine.cpp
+core Scene.cpp
+core Isolator.cpp
+core CardSamples.cpp
+core CardSettings.cpp
+desktop CardExport.cpp
+desktop State.cpp
+desktop Wav.cpp
