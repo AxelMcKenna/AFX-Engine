@@ -1,0 +1,21 @@
+[project]
+name = "afx-engine-tooling"
+version = "0.1.0"
+description = "Sound-matching and measurement tools for the AFX engine"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy==2.5.4",
+    "scipy==1.18.1",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+target-version = "py311"
+line-length = 110
+include = ["tests/**/*.py", "tools/**/*.py"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+ignore = ["E741"]

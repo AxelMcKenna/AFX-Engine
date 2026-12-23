@@ -88,7 +88,7 @@ A specific reverb question needs resolution rather than an immediate code change
 
 The 27 October measurements below resolve the static timing part of this question: Main changes the measured reflection delays substantially. Moving-control pitch behavior and the reverberator topology remain unidentified.
 
-There are multiple engine paths. The preserved [standalone runtime](../../hardware/runtime/src/core/SceneEffects.cpp) contains different Scene algorithms. The [F06 build](../../hardware/firmware/full_engine/CMakeLists.txt) compiles the maintained desktop Engine, Scene and Isolator sources directly. Calibrate the maintained engine first, identify which firmware variant is being evaluated, and keep desktop/embedded parity tests alongside later measured comparisons.
+There are multiple engine paths. The preserved [standalone runtime](https://github.com/AxelMcKenna/AFX-1000/blob/main/hardware/runtime/src/core/SceneEffects.cpp) contains different Scene algorithms. The [F06 build](https://github.com/AxelMcKenna/AFX-1000/blob/main/hardware/firmware/full_engine/CMakeLists.txt) compiles the maintained desktop Engine, Scene and Isolator sources directly. Calibrate the maintained engine first, identify which firmware variant is being evaluated, and keep desktop/embedded parity tests alongside later measured comparisons.
 
 ## Measurement campaign
 

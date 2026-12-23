@@ -1,0 +1,15 @@
+# Build output.
+build*/
+*.dSYM/
+
+# Python environments and disposable caches.
+.venv/
+.cache/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+
+.DS_Store
+
+# Generated audio.
+*.wav

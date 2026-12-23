@@ -353,6 +353,6 @@ flags to stay identical. The signed AU is then checked again against the same
 16 Engine holdouts and all 359 runtime assertions. This is a packaging replay,
 not 16 new Original programs. The VST3 copy already has a valid resource seal
 and remains byte-identical to its full qualification. The regular
-[Mac packager](../../tools/packaging/package_macos.py) also signs and strictly verifies
+[Mac packager](https://github.com/AxelMcKenna/AFX-1000/blob/main/tools/packaging/package_macos.py) also signs and strictly verifies
 copies without changing the source build products. The local preview is not a
 notarized release.
