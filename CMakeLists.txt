@@ -11,8 +11,9 @@ option(RMX_BUILD_TOOLS "Build command-line tools and probes" ${PROJECT_IS_TOP_LE
 option(RMX_BUILD_REFERENCE_HOST "Build the offline AU/VST2/VST3 reference capture host" OFF)
 set(RMX_JUCE_PATH "" CACHE PATH "Existing JUCE 8.0.6 source checkout")
 
-add_library(rmx_core src/core/NoiseModulator.cpp src/core/Spiral.cpp src/core/CutAdd.cpp src/core/TransRoll.cpp src/core/GateDrive.cpp src/core/FactoryRelease.cpp src/core/CardExport.cpp src/core/CardSamples.cpp src/core/CardSettings.cpp src/core/Scene.cpp src/core/ReverbDown.cpp src/core/ReverbUp.cpp src/core/Isolator.cpp src/core/Engine.cpp src/core/State.cpp src/core/Wav.cpp src/core/drums/Kick.cpp src/core/drums/Snare.cpp src/core/drums/Clap.cpp src/core/drums/Hat.cpp)
-set_source_files_properties(src/core/NoiseModulator.cpp src/core/Spiral.cpp src/core/CutAdd.cpp src/core/TransRoll.cpp src/core/GateDrive.cpp src/core/FactoryRelease.cpp src/core/ReverbDown.cpp src/core/ReverbUp.cpp src/core/drums/Kick.cpp src/core/drums/Snare.cpp src/core/drums/Clap.cpp src/core/drums/Hat.cpp PROPERTIES COMPILE_OPTIONS "-ffp-contract=off")
+include(cmake/EngineSources.cmake)
+add_library(rmx_core ${RMX_CORE_SOURCES})
+set_source_files_properties(${RMX_EXACT_SOURCES} PROPERTIES COMPILE_OPTIONS "-ffp-contract=off")
 target_include_directories(rmx_core PUBLIC include)
 add_library(afx::engine ALIAS rmx_core)
 set_target_properties(rmx_core PROPERTIES POSITION_INDEPENDENT_CODE ON)
